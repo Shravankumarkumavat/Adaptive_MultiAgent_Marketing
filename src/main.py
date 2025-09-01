@@ -45,9 +45,9 @@ class MarketingMultiAgentSystem:
         self.optimizer_agent = CampaignOptAgent()
         self.mcp_server = MCPServer()
     
-    async def run_demo_workflow(self):
-        """Run end-to-end demo of the marketing system"""
-        print("🚀 Starting Purple Merit Marketing Multi-Agent System Demo")
+    async def run_workflow(self):
+        """Run end-to-end code of the marketing system"""
+        print("🚀 Starting Purple Merit Marketing Multi-Agent System")
         
         # Load sample data using relative paths
         data_dir = os.path.join(os.path.dirname(os.path.dirname(__file__)), "data", "raw")
@@ -157,7 +157,7 @@ class MarketingMultiAgentSystem:
 async def main():
     """Main entry point"""
     system = MarketingMultiAgentSystem()
-    await system.run_demo_workflow()
+    await system.run_workflow()
 
 if __name__ == "__main__":
     asyncio.run(main())
