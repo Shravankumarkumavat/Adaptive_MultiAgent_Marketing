@@ -1,0 +1,27 @@
+system:
+  name: "Purple Merit Marketing Multi-Agent System"
+  version: "1.0.0"
+
+agents:
+  lead_triage:
+    id: "triage-001"
+    score_threshold: 70
+  engagement:
+    id: "engage-001"
+    max_outreach_per_day: 50
+  campaign_optimizer:
+    id: "optimize-001"
+    performance_check_interval: 3600
+
+memory:
+  short_term_ttl: 1800  # 30 minutes
+  consolidation_threshold: 10
+  max_episodic_memories: 1000
+
+rpc:
+  host: "localhost"
+  port: 8000
+  websocket_port: 8001
+
+database:
+  connection_string: "sqlite:///marketing_system.db"
